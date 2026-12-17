@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#160e19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; media-src 'self' blob:; connect-src 'self' https:; style-src 'self'; img-src 'self' data:">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="stylesheet" href="./mobile.css">
+<title>RAVE ONE Mobile</title>
+</head>
+<body>
+<main>
+<header><span class="mark" aria-hidden="true">///</span><div><strong>RAVE ONE</strong><small>MOBILE</small></div></header>
+<h1>Your library</h1>
+<div class="toolbar">
+<label>Crate <select id="crates"><option value="">All tracks</option></select></label>
+<button type="button" class="import" id="import">Import transfer</button>
+<input type="file" id="transfer" hidden>
+</div>
+<details id="paired"><summary>Receive by link</summary>
+<form id="receive"><label>Transfer link <input id="pair-link" type="url" placeholder="Paste a RAVE ONE transfer link" required></label><button>Receive library</button></form>
+</details>
+<p id="status" role="status">Open a transfer exported from RAVE ONE Studio Suite.</p>
+<label class="search">Search <input type="search" id="search" placeholder="Track, artist, or key"></label>
+<ul id="tracks" aria-label="Tracks"></ul>
+<section id="player" hidden aria-label="Track preview">
+<h2 id="playing"></h2>
+<p id="details"></p>
+<audio controls preload="metadata"></audio>
+<div id="cues" aria-label="Hot cues"></div>
+</section>
+</main>
+<script type="module" src="./mobile.js"></script>
+</body>
+</html>

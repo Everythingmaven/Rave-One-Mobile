@@ -1,0 +1,6 @@
+{
+  "appId": "studio.raveone.mobile",
+  "appName": "RAVE ONE Mobile",
+  "webDir": "mobile",
+  "server": { "androidScheme": "https" }
+}

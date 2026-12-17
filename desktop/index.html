@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'">
+<title>RAVE ONE Mobile Transfer</title>
+<link rel="stylesheet" href="../mobile/mobile.css">
+</head><body><main>
+<header><span class="mark" aria-hidden="true">///</span><div><strong>RAVE ONE</strong><small>TRANSFER</small></div></header>
+<h1>Send your library to mobile</h1>
+<p>Choose your Studio Suite metadata backup and the original audio files. Matching files are packaged on this device.</p>
+<form id="export">
+<p><label>Library backup <input id="backup" type="file" accept=".json,application/json" required></label></p>
+<p><label>Original audio files <input id="originals" type="file" multiple required></label></p>
+<button type="submit" value="file">Create transfer</button>
+<button type="submit" value="pair">Create pairing link</button>
+</form>
+<p id="status" role="status"></p>
+<p id="pair-result" hidden><label>Private transfer link <input type="url" id="pair-link" readonly></label> <button id="copy-link" type="button">Copy link</button></p>
+<p><a href="/mobile/">Open RAVE ONE Mobile</a></p>
+</main><script type="module" src="./export-page.js"></script></body></html>
